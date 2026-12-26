@@ -1,0 +1,10 @@
+name: Stash
+version: 1.0
+main: me.stash.StashPlugin
+api-version: '26.3'
+permissions:
+  stash.admin:
+    default: op
+commands:
+  spawnstash: {permission: stash.admin}
+  removestash: {permission: stash.admin}
